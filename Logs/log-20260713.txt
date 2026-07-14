@@ -1,0 +1,4 @@
+2026-07-13 00:09:55.111 +05:30 [INF] Now listening on: http://localhost:5251
+2026-07-13 00:09:55.147 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-13 00:09:55.148 +05:30 [INF] Hosting environment: Development
+2026-07-13 00:09:55.149 +05:30 [INF] Content root path: C:\react\CRN-Technical-Assessment\ProductApi\CRNProductApi

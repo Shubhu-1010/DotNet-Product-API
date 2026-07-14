@@ -1,0 +1,5 @@
+2026-07-12 23:34:56.558 +05:30 [INF] Now listening on: http://localhost:5251
+2026-07-12 23:34:56.590 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-12 23:34:56.591 +05:30 [INF] Hosting environment: Development
+2026-07-12 23:34:56.592 +05:30 [INF] Content root path: C:\react\CRN-Technical-Assessment\ProductApi\CRNProductApi
+2026-07-12 23:37:34.384 +05:30 [WRN] Failed to determine the https port for redirect.
